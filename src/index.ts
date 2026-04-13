@@ -524,6 +524,56 @@ server.tool(
   },
 );
 
+// ---------------------------------------------------------------------------
+// gtm_create_folder
+// ---------------------------------------------------------------------------
+server.tool(
+  "gtm_create_folder",
+  "Create a new folder in a workspace",
+  {
+    workspacePath: z.string().describe("Full workspace path: accounts/{aid}/containers/{cid}/workspaces/{wid}"),
+    name: z.string().describe("Folder name"),
+    notes: z.string().optional().describe("Folder notes"),
+  },
+  async ({ workspacePath, name, notes }) => {
+    const gtm = await getTagManager();
+    const res = await withBackoff(() =>
+      gtm.accounts.containers.workspaces.folders.create({
+        parent: workspacePath,
+        requestBody: { name, notes },
+      }),
+    );
+    return jsonResponse(res.data);
+  },
+);
+
+// ---------------------------------------------------------------------------
+// gtm_move_to_folder
+// ---------------------------------------------------------------------------
+server.tool(
+  "gtm_move_to_folder",
+  "Move tags, triggers, and/or variables into a folder",
+  {
+    folderPath: z.string().describe("Full folder path: accounts/{aid}/containers/{cid}/workspaces/{wid}/folders/{fid}"),
+    tagId: z.array(z.string()).optional().describe("Array of tag IDs to move"),
+    triggerId: z.array(z.string()).optional().describe("Array of trigger IDs to move"),
+    variableId: z.array(z.string()).optional().describe("Array of variable IDs to move"),
+  },
+  async ({ folderPath, tagId, triggerId, variableId }) => {
+    const gtm = await getTagManager();
+    const res = await withBackoff(() =>
+      gtm.accounts.containers.workspaces.folders.move_entities_to_folder({
+        path: folderPath,
+        requestBody: {},
+        tagId,
+        triggerId,
+        variableId,
+      }),
+    );
+    return jsonResponse({ moved: true, folderPath, tagId, triggerId, variableId });
+  },
+);
+
 // ===========================================================================
 // P1 TOOLS: AUDIT / SNAPSHOT / DIFF
 // ===========================================================================
