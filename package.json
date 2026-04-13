@@ -1,10 +1,10 @@
 {
-  "name": "@graystone/tagmanager-mcp",
+  "name": "@graystone/gtagmanager-mcp",
   "version": "0.1.0",
   "description": "MCP server wrapping Google Tag Manager API v2 for Claude Code",
   "type": "module",
   "bin": {
-    "tagmanager-mcp": "./dist/index.js"
+    "gtagmanager-mcp": "./dist/index.js"
   },
   "scripts": {
     "build": "tsc",

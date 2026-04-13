@@ -9,7 +9,7 @@ import { getTagManager, withBackoff } from "./gtm-client.js";
 const VERSION = "0.2.0";
 
 const server = new McpServer({
-  name: "tagmanager-mcp",
+  name: "gtagmanager-mcp",
   version: VERSION,
 });
 
