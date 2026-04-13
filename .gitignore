@@ -1,0 +1,17 @@
+node_modules/
+dist/
+
+# Credentials — never commit
+oauth-client.json
+token.json
+client_secret*.json
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
