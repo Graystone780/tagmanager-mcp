@@ -1,0 +1,1716 @@
+{
+  "exportedAt": "2026-04-13T03:49:22.674Z",
+  "workspacePath": "accounts/3544871748/containers/9365723/workspaces/22",
+  "tags": [
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/tags/8",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "tagId": "8",
+      "name": "LinkedIn Insight",
+      "type": "bzi",
+      "parameter": [
+        {
+          "type": "template",
+          "key": "id",
+          "value": "3133521"
+        }
+      ],
+      "fingerprint": "1776049979487",
+      "firingTriggerId": [
+        "2147479553"
+      ],
+      "tagFiringOption": "oncePerEvent",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/tags/8?apiLink=tag",
+      "monitoringMetadata": {
+        "type": "map"
+      },
+      "consentSettings": {
+        "consentStatus": "needed",
+        "consentType": {
+          "type": "list",
+          "list": [
+            {
+              "type": "template",
+              "value": "ad_storage"
+            },
+            {
+              "type": "template",
+              "value": "ad_personalization"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/tags/9",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "tagId": "9",
+      "name": "FB - Pixel - Graystone LLC",
+      "type": "html",
+      "parameter": [
+        {
+          "type": "template",
+          "key": "html",
+          "value": "<!-- Facebook Pixel Code -->\n<script>\n!function(f,b,e,v,n,t,s)\n{if(f.fbq)return;n=f.fbq=function(){n.callMethod?\nn.callMethod.apply(n,arguments):n.queue.push(arguments)};\nif(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';\nn.queue=[];t=b.createElement(e);t.async=!0;\nt.src=v;s=b.getElementsByTagName(e)[0];\ns.parentNode.insertBefore(t,s)}(window, document,'script',\n'https://connect.facebook.net/en_US/fbevents.js');\nfbq('init', '1707107992927708');\nfbq('track', 'PageView');\n</script>\n<noscript><img height=\"1\" width=\"1\" style=\"display:none\"\nsrc=\"https://www.facebook.com/tr?id=1707107992927708&ev=PageView&noscript=1\"\n/></noscript>\n<!-- End Facebook Pixel Code -->"
+        },
+        {
+          "type": "boolean",
+          "key": "supportDocumentWrite",
+          "value": "false"
+        }
+      ],
+      "fingerprint": "1776049980839",
+      "firingTriggerId": [
+        "2147479553"
+      ],
+      "tagFiringOption": "oncePerEvent",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/tags/9?apiLink=tag",
+      "paused": true,
+      "monitoringMetadata": {
+        "type": "map"
+      },
+      "consentSettings": {
+        "consentStatus": "needed",
+        "consentType": {
+          "type": "list",
+          "list": [
+            {
+              "type": "template",
+              "value": "ad_storage"
+            },
+            {
+              "type": "template",
+              "value": "ad_user_data"
+            },
+            {
+              "type": "template",
+              "value": "ad_personalization"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/tags/12",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "tagId": "12",
+      "name": "Apollo.io tag",
+      "type": "html",
+      "parameter": [
+        {
+          "type": "template",
+          "key": "html",
+          "value": "<script>function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement(\"script\");\no.src=\"https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache=\"+n,o.async=!0,o.defer=!0,\no.onload=function(){window.trackingFunctions.onLoad({appId:\"68458e4f4d36c60021e99e8e\"})},\ndocument.head.appendChild(o)}initApollo();</script>"
+        },
+        {
+          "type": "boolean",
+          "key": "supportDocumentWrite",
+          "value": "false"
+        }
+      ],
+      "fingerprint": "1776049986767",
+      "firingTriggerId": [
+        "2147479553"
+      ],
+      "tagFiringOption": "oncePerEvent",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/tags/12?apiLink=tag",
+      "paused": true,
+      "monitoringMetadata": {
+        "type": "map"
+      },
+      "consentSettings": {
+        "consentStatus": "needed",
+        "consentType": {
+          "type": "list",
+          "list": [
+            {
+              "type": "template",
+              "value": "analytics_storage"
+            },
+            {
+              "type": "template",
+              "value": "ad_storage"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/tags/18",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "tagId": "18",
+      "name": "Hubspot Tag",
+      "type": "html",
+      "parameter": [
+        {
+          "type": "template",
+          "key": "html",
+          "value": "<!-- Start of HubSpot Embed Code -->\n  <script type=\"text/javascript\" id=\"hs-script-loader\" async defer src=\"//js-na2.hs-scripts.com/243134223.js\"></script>\n<!-- End of HubSpot Embed Code -->"
+        },
+        {
+          "type": "boolean",
+          "key": "supportDocumentWrite",
+          "value": "false"
+        }
+      ],
+      "fingerprint": "1776049981754",
+      "firingTriggerId": [
+        "2147479553"
+      ],
+      "tagFiringOption": "oncePerEvent",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/tags/18?apiLink=tag",
+      "monitoringMetadata": {
+        "type": "map"
+      },
+      "consentSettings": {
+        "consentStatus": "needed",
+        "consentType": {
+          "type": "list",
+          "list": [
+            {
+              "type": "template",
+              "value": "analytics_storage"
+            },
+            {
+              "type": "template",
+              "value": "ad_storage"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/tags/19",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "tagId": "19",
+      "name": "REB2B Tag",
+      "type": "html",
+      "parameter": [
+        {
+          "type": "template",
+          "key": "html",
+          "value": "<script>!function(key) {if (window.reb2b) return;window.reb2b = {loaded: true};var s = document.createElement(\"script\");s.async = true;s.src = \"https://ddwl4m2hdecbv.cloudfront.net/b/\" + key + \"/\" + key + \".js.gz\";document.getElementsByTagName(\"script\")[0].parentNode.insertBefore(s, document.getElementsByTagName(\"script\")[0]);}(\"0NW1GHZ8YEO4\");</script>"
+        },
+        {
+          "type": "boolean",
+          "key": "supportDocumentWrite",
+          "value": "false"
+        }
+      ],
+      "fingerprint": "1776049986476",
+      "firingTriggerId": [
+        "2147479553"
+      ],
+      "tagFiringOption": "oncePerEvent",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/tags/19?apiLink=tag",
+      "monitoringMetadata": {
+        "type": "map"
+      },
+      "consentSettings": {
+        "consentStatus": "needed",
+        "consentType": {
+          "type": "list",
+          "list": [
+            {
+              "type": "template",
+              "value": "analytics_storage"
+            },
+            {
+              "type": "template",
+              "value": "ad_storage"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/tags/20",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "tagId": "20",
+      "name": "GraystoneConsulting.co GA4 Tag",
+      "type": "googtag",
+      "parameter": [
+        {
+          "type": "template",
+          "key": "tagId",
+          "value": "G-W40C9HXZCY"
+        }
+      ],
+      "fingerprint": "1776049960938",
+      "firingTriggerId": [
+        "2147479553"
+      ],
+      "tagFiringOption": "oncePerEvent",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/tags/20?apiLink=tag",
+      "monitoringMetadata": {
+        "type": "map"
+      },
+      "consentSettings": {
+        "consentStatus": "needed",
+        "consentType": {
+          "type": "list",
+          "list": [
+            {
+              "type": "template",
+              "value": "analytics_storage"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/tags/22",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "tagId": "22",
+      "name": "GA4 – Event – schedule (HubSpot Booking Click)",
+      "type": "gaawe",
+      "parameter": [
+        {
+          "type": "boolean",
+          "key": "sendEcommerceData",
+          "value": "false"
+        },
+        {
+          "type": "list",
+          "key": "eventSettingsTable",
+          "list": [
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "click_url"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{Click URL}}"
+                }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "click_text"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{Click Text}}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "template",
+          "key": "eventName",
+          "value": "schedule"
+        },
+        {
+          "type": "template",
+          "key": "measurementIdOverride",
+          "value": "{{GA4 Measurement ID}}"
+        }
+      ],
+      "fingerprint": "1776049973515",
+      "firingTriggerId": [
+        "21"
+      ],
+      "tagFiringOption": "oncePerEvent",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/tags/22?apiLink=tag",
+      "monitoringMetadata": {
+        "type": "map"
+      },
+      "consentSettings": {
+        "consentStatus": "needed",
+        "consentType": {
+          "type": "list",
+          "list": [
+            {
+              "type": "template",
+              "value": "analytics_storage"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/tags/23",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "tagId": "23",
+      "name": "Swan AI Website Visitors",
+      "type": "html",
+      "parameter": [
+        {
+          "type": "template",
+          "key": "html",
+          "value": "<script>\n  (function () {\n    var w = window;\n    var swan = (w.swan = w.swan || []);\n    if (swan.isLoaded) return;\n    swan.isLoaded = true;\n    swan.pk = 'cmnl078a100050jl2g72ofjl7';\n    var script = document.createElement('script');\n    script.type = 'text/javascript';\n    script.async = true;\n    script.src = 'https://script.getswan.com?pk=cmnl078a100050jl2g72ofjl7';\n    var head = document.getElementsByTagName('head')[0];\n    head.appendChild(script);\n  })();\n</script>"
+        },
+        {
+          "type": "boolean",
+          "key": "supportDocumentWrite",
+          "value": "false"
+        }
+      ],
+      "fingerprint": "1776049983158",
+      "firingTriggerId": [
+        "2147479553"
+      ],
+      "tagFiringOption": "oncePerEvent",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/tags/23?apiLink=tag",
+      "monitoringMetadata": {
+        "type": "map"
+      },
+      "consentSettings": {
+        "consentStatus": "needed",
+        "consentType": {
+          "type": "list",
+          "list": [
+            {
+              "type": "template",
+              "value": "analytics_storage"
+            },
+            {
+              "type": "template",
+              "value": "ad_storage"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/tags/46",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "tagId": "46",
+      "name": "GA4 Event - scorecard_start",
+      "type": "gaawe",
+      "parameter": [
+        {
+          "type": "boolean",
+          "key": "sendEcommerceData",
+          "value": "false"
+        },
+        {
+          "type": "list",
+          "key": "eventSettingsTable",
+          "list": [
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "scorecard_total_questions"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - scorecard_total_questions}}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "template",
+          "key": "eventName",
+          "value": "scorecard_start"
+        },
+        {
+          "type": "template",
+          "key": "measurementIdOverride",
+          "value": "{{GA4 Measurement ID}}"
+        }
+      ],
+      "fingerprint": "1776049966626",
+      "firingTriggerId": [
+        "40"
+      ],
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/tags/46?apiLink=tag",
+      "consentSettings": {
+        "consentStatus": "needed",
+        "consentType": {
+          "type": "list",
+          "list": [
+            {
+              "type": "template",
+              "value": "analytics_storage"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/tags/47",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "tagId": "47",
+      "name": "GA4 Event - scorecard_progress",
+      "type": "gaawe",
+      "parameter": [
+        {
+          "type": "boolean",
+          "key": "sendEcommerceData",
+          "value": "false"
+        },
+        {
+          "type": "list",
+          "key": "eventSettingsTable",
+          "list": [
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "scorecard_question_number"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - scorecard_question_number}}"
+                }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "scorecard_dimension"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - scorecard_dimension}}"
+                }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "scorecard_percent_complete"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - scorecard_percent_complete}}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "template",
+          "key": "eventName",
+          "value": "scorecard_progress"
+        },
+        {
+          "type": "template",
+          "key": "measurementIdOverride",
+          "value": "{{GA4 Measurement ID}}"
+        }
+      ],
+      "fingerprint": "1776049967486",
+      "firingTriggerId": [
+        "41"
+      ],
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/tags/47?apiLink=tag",
+      "consentSettings": {
+        "consentStatus": "needed",
+        "consentType": {
+          "type": "list",
+          "list": [
+            {
+              "type": "template",
+              "value": "analytics_storage"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/tags/48",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "tagId": "48",
+      "name": "GA4 Event - scorecard_complete",
+      "type": "gaawe",
+      "parameter": [
+        {
+          "type": "boolean",
+          "key": "sendEcommerceData",
+          "value": "false"
+        },
+        {
+          "type": "list",
+          "key": "eventSettingsTable",
+          "list": [
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "scorecard_score_overall"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - scorecard_score_overall}}"
+                }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "scorecard_score_label"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - scorecard_score_label}}"
+                }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "scorecard_score_strategy"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - scorecard_score_strategy}}"
+                }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "scorecard_score_infrastructure"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - scorecard_score_infrastructure}}"
+                }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "scorecard_score_demand_gen"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - scorecard_score_demand_gen}}"
+                }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "scorecard_score_team"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - scorecard_score_team}}"
+                }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "scorecard_score_measurement"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - scorecard_score_measurement}}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "template",
+          "key": "eventName",
+          "value": "scorecard_complete"
+        },
+        {
+          "type": "template",
+          "key": "measurementIdOverride",
+          "value": "{{GA4 Measurement ID}}"
+        }
+      ],
+      "fingerprint": "1776049968407",
+      "firingTriggerId": [
+        "42"
+      ],
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/tags/48?apiLink=tag",
+      "consentSettings": {
+        "consentStatus": "needed",
+        "consentType": {
+          "type": "list",
+          "list": [
+            {
+              "type": "template",
+              "value": "analytics_storage"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/tags/49",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "tagId": "49",
+      "name": "GA4 Event - scorecard_cta_click",
+      "type": "gaawe",
+      "parameter": [
+        {
+          "type": "boolean",
+          "key": "sendEcommerceData",
+          "value": "false"
+        },
+        {
+          "type": "list",
+          "key": "eventSettingsTable",
+          "list": [
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "cta_label"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - cta_label}}"
+                }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "cta_destination"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - cta_destination}}"
+                }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "scorecard_score_overall"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - scorecard_score_overall}}"
+                }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "scorecard_score_label"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - scorecard_score_label}}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "template",
+          "key": "eventName",
+          "value": "scorecard_cta_click"
+        },
+        {
+          "type": "template",
+          "key": "measurementIdOverride",
+          "value": "{{GA4 Measurement ID}}"
+        }
+      ],
+      "fingerprint": "1776049969285",
+      "firingTriggerId": [
+        "43"
+      ],
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/tags/49?apiLink=tag",
+      "consentSettings": {
+        "consentStatus": "needed",
+        "consentType": {
+          "type": "list",
+          "list": [
+            {
+              "type": "template",
+              "value": "analytics_storage"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/tags/50",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "tagId": "50",
+      "name": "GA4 Event - generate_lead",
+      "type": "gaawe",
+      "parameter": [
+        {
+          "type": "boolean",
+          "key": "sendEcommerceData",
+          "value": "false"
+        },
+        {
+          "type": "list",
+          "key": "eventSettingsTable",
+          "list": [
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "lead_source"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - lead_source}}"
+                }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "company_size"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - company_size}}"
+                }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "scorecard_score_overall"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - scorecard_score_overall}}"
+                }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "scorecard_score_label"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - scorecard_score_label}}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "template",
+          "key": "eventName",
+          "value": "generate_lead"
+        },
+        {
+          "type": "template",
+          "key": "measurementIdOverride",
+          "value": "{{GA4 Measurement ID}}"
+        }
+      ],
+      "fingerprint": "1776049970305",
+      "firingTriggerId": [
+        "44"
+      ],
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/tags/50?apiLink=tag",
+      "consentSettings": {
+        "consentStatus": "needed",
+        "consentType": {
+          "type": "list",
+          "list": [
+            {
+              "type": "template",
+              "value": "analytics_storage"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/tags/51",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "tagId": "51",
+      "name": "GA4 Event - scorecard_restart",
+      "type": "gaawe",
+      "parameter": [
+        {
+          "type": "boolean",
+          "key": "sendEcommerceData",
+          "value": "false"
+        },
+        {
+          "type": "list",
+          "key": "eventSettingsTable",
+          "list": [
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "scorecard_score_overall"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - scorecard_score_overall}}"
+                }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                {
+                  "type": "template",
+                  "key": "parameter",
+                  "value": "scorecard_score_label"
+                },
+                {
+                  "type": "template",
+                  "key": "parameterValue",
+                  "value": "{{DLV - scorecard_score_label}}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "template",
+          "key": "eventName",
+          "value": "scorecard_restart"
+        },
+        {
+          "type": "template",
+          "key": "measurementIdOverride",
+          "value": "{{GA4 Measurement ID}}"
+        }
+      ],
+      "fingerprint": "1776049971349",
+      "firingTriggerId": [
+        "45"
+      ],
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/tags/51?apiLink=tag",
+      "consentSettings": {
+        "consentStatus": "needed",
+        "consentType": {
+          "type": "list",
+          "list": [
+            {
+              "type": "template",
+              "value": "analytics_storage"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/tags/52",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "tagId": "52",
+      "name": "Consent Mode - Default Settings",
+      "type": "html",
+      "priority": {
+        "type": "integer",
+        "value": "100"
+      },
+      "parameter": [
+        {
+          "type": "template",
+          "key": "html",
+          "value": "<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n\n  gtag('consent', 'default', {\n    'ad_storage': 'denied',\n    'ad_user_data': 'denied',\n    'ad_personalization': 'denied',\n    'analytics_storage': 'denied',\n    'functionality_storage': 'denied',\n    'personalization_storage': 'denied',\n    'security_storage': 'granted',\n    'wait_for_update': 500\n  });\n\n  gtag('set', 'ads_data_redaction', true);\n  gtag('set', 'url_passthrough', true);\n</script>"
+        },
+        {
+          "type": "boolean",
+          "key": "supportDocumentWrite",
+          "value": "false"
+        }
+      ],
+      "fingerprint": "1776049938876",
+      "firingTriggerId": [
+        "2147479553"
+      ],
+      "tagFiringOption": "oncePerEvent",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/tags/52?apiLink=tag",
+      "consentSettings": {
+        "consentStatus": "notNeeded"
+      }
+    }
+  ],
+  "triggers": [
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/triggers/40",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "triggerId": "40",
+      "name": "CE - scorecard_start",
+      "type": "customEvent",
+      "customEventFilter": [
+        {
+          "type": "equals",
+          "parameter": [
+            {
+              "type": "template",
+              "key": "arg0",
+              "value": "{{_event}}"
+            },
+            {
+              "type": "template",
+              "key": "arg1",
+              "value": "scorecard_start"
+            }
+          ]
+        }
+      ],
+      "fingerprint": "1776047564863",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/triggers/40?apiLink=trigger"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/triggers/41",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "triggerId": "41",
+      "name": "CE - scorecard_progress",
+      "type": "customEvent",
+      "customEventFilter": [
+        {
+          "type": "equals",
+          "parameter": [
+            {
+              "type": "template",
+              "key": "arg0",
+              "value": "{{_event}}"
+            },
+            {
+              "type": "template",
+              "key": "arg1",
+              "value": "scorecard_progress"
+            }
+          ]
+        }
+      ],
+      "fingerprint": "1776047565075",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/triggers/41?apiLink=trigger"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/triggers/42",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "triggerId": "42",
+      "name": "CE - scorecard_complete",
+      "type": "customEvent",
+      "customEventFilter": [
+        {
+          "type": "equals",
+          "parameter": [
+            {
+              "type": "template",
+              "key": "arg0",
+              "value": "{{_event}}"
+            },
+            {
+              "type": "template",
+              "key": "arg1",
+              "value": "scorecard_complete"
+            }
+          ]
+        }
+      ],
+      "fingerprint": "1776047565318",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/triggers/42?apiLink=trigger"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/triggers/43",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "triggerId": "43",
+      "name": "CE - scorecard_cta_click",
+      "type": "customEvent",
+      "customEventFilter": [
+        {
+          "type": "equals",
+          "parameter": [
+            {
+              "type": "template",
+              "key": "arg0",
+              "value": "{{_event}}"
+            },
+            {
+              "type": "template",
+              "key": "arg1",
+              "value": "scorecard_cta_click"
+            }
+          ]
+        }
+      ],
+      "fingerprint": "1776047565517",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/triggers/43?apiLink=trigger"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/triggers/44",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "triggerId": "44",
+      "name": "CE - generate_lead",
+      "type": "customEvent",
+      "customEventFilter": [
+        {
+          "type": "equals",
+          "parameter": [
+            {
+              "type": "template",
+              "key": "arg0",
+              "value": "{{_event}}"
+            },
+            {
+              "type": "template",
+              "key": "arg1",
+              "value": "generate_lead"
+            }
+          ]
+        }
+      ],
+      "fingerprint": "1776047565701",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/triggers/44?apiLink=trigger"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/triggers/45",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "triggerId": "45",
+      "name": "CE - scorecard_restart",
+      "type": "customEvent",
+      "customEventFilter": [
+        {
+          "type": "equals",
+          "parameter": [
+            {
+              "type": "template",
+              "key": "arg0",
+              "value": "{{_event}}"
+            },
+            {
+              "type": "template",
+              "key": "arg1",
+              "value": "scorecard_restart"
+            }
+          ]
+        }
+      ],
+      "fingerprint": "1776047571925",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/triggers/45?apiLink=trigger"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/triggers/21",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "triggerId": "21",
+      "name": "Trigger – Link Click – HubSpot Booking",
+      "type": "linkClick",
+      "filter": [
+        {
+          "type": "contains",
+          "parameter": [
+            {
+              "type": "template",
+              "key": "arg0",
+              "value": "{{Click URL}}"
+            },
+            {
+              "type": "template",
+              "key": "arg1",
+              "value": "hubspot.com/will-gray"
+            }
+          ]
+        }
+      ],
+      "autoEventFilter": [
+        {
+          "type": "contains",
+          "parameter": [
+            {
+              "type": "template",
+              "key": "arg0",
+              "value": "{{Page Hostname}}"
+            },
+            {
+              "type": "template",
+              "key": "arg1",
+              "value": "graystoneconsulting.co"
+            }
+          ]
+        }
+      ],
+      "waitForTags": {
+        "type": "boolean",
+        "value": "true"
+      },
+      "checkValidation": {
+        "type": "boolean",
+        "value": "false"
+      },
+      "waitForTagsTimeout": {
+        "type": "template",
+        "value": "2000"
+      },
+      "uniqueTriggerId": {
+        "type": "template"
+      },
+      "fingerprint": "1773064170253",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/triggers/21?apiLink=trigger"
+    }
+  ],
+  "variables": [
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/variables/24",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "variableId": "24",
+      "name": "GA4 Measurement ID",
+      "type": "c",
+      "parameter": [
+        {
+          "type": "template",
+          "key": "value",
+          "value": "G-W40C9HXZCY"
+        }
+      ],
+      "fingerprint": "1776047531151",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/variables/24?apiLink=variable"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/variables/25",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "variableId": "25",
+      "name": "DLV - scorecard_total_questions",
+      "type": "v",
+      "parameter": [
+        {
+          "type": "integer",
+          "key": "dataLayerVersion",
+          "value": "2"
+        },
+        {
+          "type": "template",
+          "key": "name",
+          "value": "scorecard_total_questions"
+        }
+      ],
+      "fingerprint": "1776047531420",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/variables/25?apiLink=variable"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/variables/26",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "variableId": "26",
+      "name": "DLV - scorecard_question_number",
+      "type": "v",
+      "parameter": [
+        {
+          "type": "integer",
+          "key": "dataLayerVersion",
+          "value": "2"
+        },
+        {
+          "type": "template",
+          "key": "name",
+          "value": "scorecard_question_number"
+        }
+      ],
+      "fingerprint": "1776047531670",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/variables/26?apiLink=variable"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/variables/27",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "variableId": "27",
+      "name": "DLV - scorecard_dimension",
+      "type": "v",
+      "parameter": [
+        {
+          "type": "integer",
+          "key": "dataLayerVersion",
+          "value": "2"
+        },
+        {
+          "type": "template",
+          "key": "name",
+          "value": "scorecard_dimension"
+        }
+      ],
+      "fingerprint": "1776047532006",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/variables/27?apiLink=variable"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/variables/28",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "variableId": "28",
+      "name": "DLV - scorecard_percent_complete",
+      "type": "v",
+      "parameter": [
+        {
+          "type": "integer",
+          "key": "dataLayerVersion",
+          "value": "2"
+        },
+        {
+          "type": "template",
+          "key": "name",
+          "value": "scorecard_percent_complete"
+        }
+      ],
+      "fingerprint": "1776047532284",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/variables/28?apiLink=variable"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/variables/29",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "variableId": "29",
+      "name": "DLV - scorecard_score_overall",
+      "type": "v",
+      "parameter": [
+        {
+          "type": "integer",
+          "key": "dataLayerVersion",
+          "value": "2"
+        },
+        {
+          "type": "template",
+          "key": "name",
+          "value": "scorecard_score_overall"
+        }
+      ],
+      "fingerprint": "1776047536835",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/variables/29?apiLink=variable"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/variables/30",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "variableId": "30",
+      "name": "DLV - scorecard_score_label",
+      "type": "v",
+      "parameter": [
+        {
+          "type": "integer",
+          "key": "dataLayerVersion",
+          "value": "2"
+        },
+        {
+          "type": "template",
+          "key": "name",
+          "value": "scorecard_score_label"
+        }
+      ],
+      "fingerprint": "1776047537801",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/variables/30?apiLink=variable"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/variables/31",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "variableId": "31",
+      "name": "DLV - scorecard_score_strategy",
+      "type": "v",
+      "parameter": [
+        {
+          "type": "integer",
+          "key": "dataLayerVersion",
+          "value": "2"
+        },
+        {
+          "type": "template",
+          "key": "name",
+          "value": "scorecard_score_strategy"
+        }
+      ],
+      "fingerprint": "1776047539262",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/variables/31?apiLink=variable"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/variables/32",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "variableId": "32",
+      "name": "DLV - scorecard_score_infrastructure",
+      "type": "v",
+      "parameter": [
+        {
+          "type": "integer",
+          "key": "dataLayerVersion",
+          "value": "2"
+        },
+        {
+          "type": "template",
+          "key": "name",
+          "value": "scorecard_score_infrastructure"
+        }
+      ],
+      "fingerprint": "1776047540161",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/variables/32?apiLink=variable"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/variables/33",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "variableId": "33",
+      "name": "DLV - scorecard_score_demand_gen",
+      "type": "v",
+      "parameter": [
+        {
+          "type": "integer",
+          "key": "dataLayerVersion",
+          "value": "2"
+        },
+        {
+          "type": "template",
+          "key": "name",
+          "value": "scorecard_score_demand_gen"
+        }
+      ],
+      "fingerprint": "1776047540888",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/variables/33?apiLink=variable"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/variables/34",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "variableId": "34",
+      "name": "DLV - scorecard_score_team",
+      "type": "v",
+      "parameter": [
+        {
+          "type": "integer",
+          "key": "dataLayerVersion",
+          "value": "2"
+        },
+        {
+          "type": "template",
+          "key": "name",
+          "value": "scorecard_score_team"
+        }
+      ],
+      "fingerprint": "1776047545269",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/variables/34?apiLink=variable"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/variables/35",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "variableId": "35",
+      "name": "DLV - scorecard_score_measurement",
+      "type": "v",
+      "parameter": [
+        {
+          "type": "integer",
+          "key": "dataLayerVersion",
+          "value": "2"
+        },
+        {
+          "type": "template",
+          "key": "name",
+          "value": "scorecard_score_measurement"
+        }
+      ],
+      "fingerprint": "1776047546733",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/variables/35?apiLink=variable"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/variables/36",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "variableId": "36",
+      "name": "DLV - cta_label",
+      "type": "v",
+      "parameter": [
+        {
+          "type": "integer",
+          "key": "dataLayerVersion",
+          "value": "2"
+        },
+        {
+          "type": "template",
+          "key": "name",
+          "value": "cta_label"
+        }
+      ],
+      "fingerprint": "1776047547148",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/variables/36?apiLink=variable"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/variables/37",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "variableId": "37",
+      "name": "DLV - cta_destination",
+      "type": "v",
+      "parameter": [
+        {
+          "type": "integer",
+          "key": "dataLayerVersion",
+          "value": "2"
+        },
+        {
+          "type": "template",
+          "key": "name",
+          "value": "cta_destination"
+        }
+      ],
+      "fingerprint": "1776047548051",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/variables/37?apiLink=variable"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/variables/38",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "variableId": "38",
+      "name": "DLV - lead_source",
+      "type": "v",
+      "parameter": [
+        {
+          "type": "integer",
+          "key": "dataLayerVersion",
+          "value": "2"
+        },
+        {
+          "type": "template",
+          "key": "name",
+          "value": "lead_source"
+        }
+      ],
+      "fingerprint": "1776047549131",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/variables/38?apiLink=variable"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/variables/39",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "variableId": "39",
+      "name": "DLV - company_size",
+      "type": "v",
+      "parameter": [
+        {
+          "type": "integer",
+          "key": "dataLayerVersion",
+          "value": "2"
+        },
+        {
+          "type": "template",
+          "key": "name",
+          "value": "company_size"
+        }
+      ],
+      "fingerprint": "1776047553484",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/9365723/workspaces/22/variables/39?apiLink=variable"
+    }
+  ],
+  "builtInVariables": [
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/built_in_variables",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "type": "clickClasses",
+      "name": "Click Classes"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/built_in_variables",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "type": "clickId",
+      "name": "Click ID"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/built_in_variables",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "type": "clickUrl",
+      "name": "Click URL"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/built_in_variables",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "type": "clickText",
+      "name": "Click Text"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/built_in_variables",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "type": "pageUrl",
+      "name": "Page URL"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/built_in_variables",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "type": "pageHostname",
+      "name": "Page Hostname"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/built_in_variables",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "type": "pagePath",
+      "name": "Page Path"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/built_in_variables",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "type": "referrer",
+      "name": "Referrer"
+    },
+    {
+      "path": "accounts/3544871748/containers/9365723/workspaces/22/built_in_variables",
+      "accountId": "3544871748",
+      "containerId": "9365723",
+      "workspaceId": "22",
+      "type": "event",
+      "name": "Event"
+    }
+  ],
+  "folders": []
+}

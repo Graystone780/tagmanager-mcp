@@ -1,0 +1,67 @@
+{
+  "exportedAt": "2026-04-13T03:49:22.859Z",
+  "workspacePath": "accounts/3544871748/containers/230937261/workspaces/2",
+  "tags": [
+    {
+      "path": "accounts/3544871748/containers/230937261/workspaces/2/tags/4",
+      "accountId": "3544871748",
+      "containerId": "230937261",
+      "workspaceId": "2",
+      "tagId": "4",
+      "name": "HubSpot",
+      "type": "cvt_M69N9",
+      "parameter": [
+        {
+          "type": "template",
+          "key": "logType",
+          "value": "debug"
+        },
+        {
+          "type": "template",
+          "key": "adStorageConsent",
+          "value": "optional"
+        },
+        {
+          "type": "template",
+          "key": "apiKey",
+          "value": "243134223"
+        },
+        {
+          "type": "template",
+          "key": "customBehavioralEventEventName",
+          "value": "{{Event Name}}"
+        },
+        {
+          "type": "template",
+          "key": "type",
+          "value": "trackCustomBehavioralEvent"
+        }
+      ],
+      "fingerprint": "1776051134096",
+      "firingTriggerId": [
+        "2147479574"
+      ],
+      "tagFiringOption": "oncePerEvent",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/3544871748/containers/230937261/workspaces/2/tags/4?apiLink=tag",
+      "monitoringMetadata": {
+        "type": "map"
+      },
+      "consentSettings": {
+        "consentStatus": "notSet"
+      }
+    }
+  ],
+  "triggers": [],
+  "variables": [],
+  "builtInVariables": [
+    {
+      "path": "accounts/3544871748/containers/230937261/workspaces/2/built_in_variables",
+      "accountId": "3544871748",
+      "containerId": "230937261",
+      "workspaceId": "2",
+      "type": "eventName",
+      "name": "Event Name"
+    }
+  ],
+  "folders": []
+}
