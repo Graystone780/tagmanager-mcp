@@ -1,0 +1,18 @@
+{
+  "exportedAt": "2026-04-13T02:59:05.078Z",
+  "workspacePath": "accounts/3544871748/containers/230937261/workspaces/2",
+  "tags": [],
+  "triggers": [],
+  "variables": [],
+  "builtInVariables": [
+    {
+      "path": "accounts/3544871748/containers/230937261/workspaces/2/built_in_variables",
+      "accountId": "3544871748",
+      "containerId": "230937261",
+      "workspaceId": "2",
+      "type": "eventName",
+      "name": "Event Name"
+    }
+  ],
+  "folders": []
+}

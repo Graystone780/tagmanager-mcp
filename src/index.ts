@@ -217,6 +217,47 @@ server.tool(
 // ===========================================================================
 
 // ---------------------------------------------------------------------------
+// gtm_list_clients (sGTM)
+// ---------------------------------------------------------------------------
+server.tool(
+  "gtm_list_clients",
+  "List all clients in a workspace (server-side containers only)",
+  {
+    workspacePath: z.string().describe("Full workspace path: accounts/{aid}/containers/{cid}/workspaces/{wid}"),
+  },
+  async ({ workspacePath }) => {
+    const gtm = await getTagManager();
+    const res = await withBackoff(() =>
+      gtm.accounts.containers.workspaces.clients.list({ parent: workspacePath }),
+    );
+    return jsonResponse(res.data.client ?? []);
+  },
+);
+
+// ---------------------------------------------------------------------------
+// gtm_create_client (sGTM)
+// ---------------------------------------------------------------------------
+server.tool(
+  "gtm_create_client",
+  "Create a new client in a server-side workspace. clientConfig is the full Client resource body (name, type, parameter, etc.)",
+  {
+    workspacePath: z.string().describe("Full workspace path: accounts/{aid}/containers/{cid}/workspaces/{wid}"),
+    clientConfig: z.string().describe("JSON string of the Client resource body per GTM API v2 schema"),
+  },
+  async ({ workspacePath, clientConfig }) => {
+    const gtm = await getTagManager();
+    const body = JSON.parse(clientConfig);
+    const res = await withBackoff(() =>
+      gtm.accounts.containers.workspaces.clients.create({
+        parent: workspacePath,
+        requestBody: body,
+      }),
+    );
+    return jsonResponse(res.data);
+  },
+);
+
+// ---------------------------------------------------------------------------
 // gtm_create_tag
 // ---------------------------------------------------------------------------
 server.tool(
