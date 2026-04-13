@@ -64,8 +64,11 @@ Once the server is running, these need to be set up in the sGTM container:
 - Fires on: All GA4 client events
 
 ### (Optional) Additional tags to add later:
-- **Meta Conversions API** — server-side Meta pixel (replaces client-side FB Pixel)
-- **LinkedIn CAPI** — server-side LinkedIn conversion tracking
+- **Meta Conversions API (CAPI)** — server-side conversion tracking, replaces/supplements client-side FB Pixel. Requires:
+    - Meta Pixel ID (e.g., `1707107992927708`)
+    - API Access Token (generate in Meta Events Manager > Settings > Conversions API > Generate Access Token)
+    - The access token goes into the CAPI tag configuration in the sGTM container
+- **LinkedIn Conversions API** — server-side LinkedIn conversion tracking
 - **HubSpot** — server-side event forwarding
 
 ## Step 5: Update Web Container
